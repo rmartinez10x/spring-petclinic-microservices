@@ -284,6 +284,12 @@ Several test modules are included for running web functional tests that report t
 
 Each module uses the `coverage-integration` library (`com.parasoft:coverage-integration-*`) for Parasoft CTP session management, baggage header injection, and test result reporting. See each module's README for configuration details.
 
+The vendored `1.0.0-SNAPSHOT` artifacts in `jtest/.m2/repository/com/parasoft` were built from
+[`parasoft/coverage-integration` commit `3471a858c1130ef106242b9d4c33ff9f950a9054`](https://github.com/parasoft/coverage-integration/tree/3471a858c1130ef106242b9d4c33ff9f950a9054)
+using `mvn -B -ntp verify` with Java 17. When refreshing them, replace the runtime,
+source, and Javadoc JARs together with their module and parent POMs. Jenkins agents
+with cached copies of this SNAPSHOT must refresh them before using the updated artifacts.
+
 
 ## In case you find a bug/suggested improvement for Spring Petclinic Microservices
 
